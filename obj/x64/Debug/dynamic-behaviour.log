@@ -1,0 +1,7 @@
+﻿  main.cpp
+  ofApp.cpp
+LINK : warning LNK4075: se omite '/INCREMENTAL' debido a la especificación '/FORCE'
+     Creando biblioteca bin\dynamic-behaviour_debug.lib y objeto bin\dynamic-behaviour_debug.exp
+  dynamic-behaviour.vcxproj -> C:\Users\Usuario\Desktop\dynamic-behaviour\bin\dynamic-behaviour_debug.exe
+  No se encuentra el archivo: *.dll
+  0 archivo(s) copiado(s)

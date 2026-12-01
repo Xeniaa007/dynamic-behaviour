@@ -2,23 +2,19 @@
 
 #include "ofMain.h"
 
-class ofApp : public ofBaseApp{
+class ofApp : public ofBaseApp {
+public:
+    void setup() override;
+    void update() override;
+    void draw() override;
+    void keyPressed(int key) override;
 
-	public:
-		void setup();
-		void update();
-		void draw();
+private:
+    void drawNoiseBlock(int index, float t, float baseX, float baseY,
+        float wMin, float wMax, float hMin, float hMax,
+        float rotRange, float alphaVal, int paletteMode);
 
-		void keyPressed(int key);
-		void keyReleased(int key);
-		void mouseMoved(int x, int y );
-		void mouseDragged(int x, int y, int button);
-		void mousePressed(int x, int y, int button);
-		void mouseReleased(int x, int y, int button);
-		void mouseEntered(int x, int y);
-		void mouseExited(int x, int y);
-		void windowResized(int w, int h);
-		void dragEvent(ofDragInfo dragInfo);
-		void gotMessage(ofMessage msg);
-		
+    int currentPhase = 1; // 1 a 4
+    int numShapes = 140;
+    float timeSpeed = 0.25f;
 };
